@@ -3,7 +3,7 @@
 ## 👩‍💻 About me
 <p>🇫🇷 I live in Tours, France</p>
 <p>📜 I have a B.A in English and French as a foreign language</p>
-<p>🏫 I graduated from CEFIM in July 2024, with a professional certification in web design</p>
+<p>🏫 I graduated from CEFIM in July 2024, with a professional certification in web design, and in July 2025, with a professional certification in web development</p>
 
 ## 📣 You can find me on
 <div id="badges">
