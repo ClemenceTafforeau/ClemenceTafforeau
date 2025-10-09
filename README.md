@@ -7,10 +7,10 @@
 
 ## 📣 You can find me on
 <div id="badges">
-  <a href="https://www.linkedin.com/in/clmnc-tafforeau/">
+  <a href="https://www.linkedin.com/in/clmnc-tafforeau/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="https://www.behance.net/clmenctaffore">
+  <a href="https://www.behance.net/clmenctaffore" target="_blank">
     <img src="https://img.shields.io/badge/Behance-blue?style=for-the-badge&logo=behance&logoColor=white" alt="Behance Badge"/>
   </a>
 </div>
