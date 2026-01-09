@@ -3,7 +3,7 @@
 ## 👩‍💻 About me
 <p>🇫🇷 I live in Tours, France</p>
 <p>📜 I have a B.A in English and French as a foreign language</p>
-<p>🏫 I graduated from CEFIM in July 2024, with a professional certification in web design, and in July 2025, with a professional certification in web development</p>
+<p>🏫 I graduated from CEFIM in July 2024, with a professional certification in web design, and in July 2025, with a professional certification in web development. I am currently undertaking my second apprenticeship in web development.</p>
 
 ## 📣 You can find me on
 <div id="badges">
@@ -38,9 +38,8 @@
 
 ## :bulb: I am learning to use
 <div>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
+  <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
 </div>
 
 ## :telescope: Currently working on
