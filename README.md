@@ -74,5 +74,5 @@ Wireframing · prototyping · design systems · brand identity · responsive des
  
 - **Poiesis Interactive** — web development & UI/UX lead for an indie game studio: visual identity, website, CI/CD with GitHub Actions, automated accessibility tests (Playwright + axe)
 - **[Kubeia](https://kubeia.vercel.app/)** — a dungeon crawler browser game inspired by Dungeons & Dragons and Greek mythology
-- **The Old World Behind Us** — a narrative 2D point-and-click with fixed shots, dialogue choices, puzzles and mini-games, set in the late 1960s in France, built with Godot
-- **Shinies** — a personal BuJo-inspired app built with Angular and Java
+- **The Old World Behind Us** — a narrative 2D point-and-click game with fixed shots, dialogue choices, puzzles and mini-games, set in late 1960s France, built with Godot
+- **Shinies** — a personal Bullet Journal-inspired app built with Angular and Java
